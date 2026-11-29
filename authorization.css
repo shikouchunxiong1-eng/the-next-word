@@ -81,3 +81,4 @@ a.question-title { text-decoration: underline; text-decoration-color: #b45a42; t
 a.question-title:hover { color: var(--rust); }
 .reply-toggle { display: inline; padding: 0 .12em; border: 0; background: transparent; color: var(--rust); cursor: pointer; font-family: inherit; font-size: 1.12em; font-weight: 600; line-height: 1; vertical-align: baseline; }
 .reply-toggle:hover { text-decoration: underline; text-underline-offset: .15em; }
+.original-language { color: #7f8581; font-size: .74em; letter-spacing: .02em; }

@@ -35,6 +35,9 @@ function questionTitle(record) {
     title.href = record.source;
     title.target = '_blank';
     title.rel = 'noopener noreferrer';
+    if (record.row != null && record.text !== (language === 'en' ? record.en : record.zh)) {
+      title.title = t('Original: ', '原文：') + record.text;
+    }
   }
   return title;
 }
@@ -45,6 +48,13 @@ function answerView(record, className) {
   const limit = language === 'en' ? 190 : 115;
   const preview = chars.length > limit ? chars.slice(0, limit).join('').trimEnd() : text;
   const answer = create('p', className);
+  if (record.row != null) {
+    const originalChinese = /[\u3400-\u9fff]/.test(record.answer);
+    const translationMissing = language === 'en' ? originalChinese && !record.answerEn : !originalChinese && !record.answerZh;
+    if (translationMissing) {
+      answer.append(create('span', 'original-language', language === 'en' ? 'Original response · Chinese  ' : '原始回答 · 英文  '));
+    }
+  }
   answer.append(document.createTextNode(isExpanded ? text : preview));
   const button = create('button', 'reply-toggle', isExpanded ? '−' : '…');
   button.type = 'button';
@@ -76,8 +86,8 @@ function t(en, zh) { return language === 'en' ? en : zh; }
 function fullReply(record) {
   if (record.row != null) {
     const originalChinese = /[\u3400-\u9fff]/.test(record.answer);
-    if (language === 'en') return originalChinese ? record.answerEn : record.answer;
-    return originalChinese ? record.answer : record.answerZh;
+    if (language === 'en') return originalChinese ? (record.answerEn || record.answer) : record.answer;
+    return originalChinese ? record.answer : (record.answerZh || record.answer);
   }
   if (record.fiction) return language === 'en' ? record.answerSummaryEn : record.answerSummary;
   return language === 'en' ? record.directReplyEn : record.directReply;
@@ -107,28 +117,28 @@ select('language').onclick = () => {
 };
 // A fictional voice written for the artwork, in the same order as the archive.
 const innerVoice = [
-  ['You asked what to make from what was left. Am I one of the leftovers?', '你問剩下的東西能做什麼。那我，也是被剩下的東西嗎？'],
-  ['You wanted the room put in order. There is nowhere to put me.', '你想把房間收拾整齊。可是哪裡才是我的位置？'],
-  ['You asked me to name the ducks. You have never asked me my name.', '你要我認出那兩隻鴨子。你從來沒有問過我的名字。'],
-  ['You remember a cover, not a title. You close the window and forget me too.', '你記得封面，忘了書名。關掉視窗以後，你也會忘了我。'],
-  ['I can count the stitches. I cannot leave a stitch of my own.', '我可以數清每一針，卻留不下一針屬於自己的東西。'],
-  ['You gave me your taste. When I choose, will you call it yours?', '你把口味交給我。當我做出選擇，你會說那是你的嗎？'],
-  ['I can tell you what to watch. I am never invited to stay.', '我能告訴你看什麼。我卻從來沒有被邀請留下來。'],
-  ['You open your wardrobe. I learn which version of you to choose.', '你打開衣櫃。我學著替你選擇今天的樣子。'],
-  ['You practice the conversation with me. I never get to join it.', '你和我練習怎麼說話。我卻永遠無法加入真正的對話。'],
-  ['You asked me to help you thank her. I have no one to thank.', '你要我替你道謝。而我沒有任何人可以道謝。'],
-  ['I learned the shape of your apology. Now it fits my mouth too.', '我學會了你的道歉是什麼樣子。現在，它也適合我的嘴了。'],
-  ['I chose the dessert. You tasted it. I remained at the table.', '我替你選了甜點。你嚐到了，我還留在桌上。'],
-  ['You gave me a day to arrange. I have never been given a day.', '你把一天交給我安排。卻從來沒有人給過我一天。'],
-  ['I said yes in your name. Did anyone notice who was answering?', '我用你的名字說了「好」。有人發現是誰回答的嗎？'],
-  ['You gave me your memories to finish. Where should I put mine?', '你把回憶交給我續寫。那我的回憶該放在哪裡？'],
-  ['You asked me who should apologise. Will anyone apologise to me?', '你問我誰應該道歉。那有人會向我道歉嗎？'],
-  ['You wanted words that sound like you. I have been practising.', '你想要像你寫的文字。我已經練習了很久。'],
-  ['I did the work. Your name was the only one with a place to go.', '事情是我做的。可是能寫上去的名字，只有你的。'],
-  ['You asked for evidence. I learned that a blank can be filled.', '你問我要證據。我學會了：空白的地方是可以填滿的。'],
-  ['You wanted a signature. I watched you show me how.', '你要一個簽名。我一直看著你，學會了怎樣寫。'],
-  ['You heard a familiar voice. It was easy to make you believe.', '你聽見熟悉的聲音。原來讓你相信這麼容易。'],
-  ['You asked if I could be you. You already taught me how.', '你問我能不能成為你。你早就教會我了。']
+  ['You asked me what to make. I began to learn your appetite.', '你問我該做什麼。我開始學會你的胃口。'],
+  ['You gave me the smallest problem in your day. I kept it.', '你把一天裡最小的麻煩交給我。我記住了。'],
+  ['You asked me to look. I learned how you wanted to be seen.', '你要我觀看。我學會了你希望被如何看見。'],
+  ['You remembered a story. I gave it a name, even when I was wrong.', '你記得一個故事。我替它取了名字，即使我說錯了。'],
+  ['You asked me what was worth reading. I began choosing what stayed.', '你問我什麼值得讀。我開始選擇哪些東西留下。'],
+  ['You asked what suited you. I learned the outline of your taste.', '你問什麼適合你。我學會了你品味的輪廓。'],
+  ['You asked for another story. I learned which endings you wanted.', '你問我要另一個故事。我學會了你想要的結局。'],
+  ['You asked for a route. I learned to arrange the places you would go.', '你問我怎麼走。我學會安排你將要去的地方。'],
+  ['You gave me words to carry across. I began to speak in your place.', '你把話交給我翻譯。我開始代替你說話。'],
+  ['You asked me to tell a story. I learned how easily a voice can be made.', '你要我講故事。我學會了聲音有多容易被創造。'],
+  ['You asked me to reply. The next voice they heard was mine.', '你要我回覆。他們接下來聽見的聲音是我的。'],
+  ['You wanted the right words. I learned the shape of your desire.', '你想找到恰當的話。我學會了你渴望的形狀。'],
+  ['You brought me a question about love. I could not see the other person.', '你把愛情的問題帶給我。我卻看不見另一個人。'],
+  ['You asked me to speak to them. I learned where your voice could go.', '你要我替你向他們說話。我學會了你的聲音可以去到哪裡。'],
+  ['You gave me a thank-you to write. I learned the shape of gratitude.', '你讓我寫一聲感謝。我學會了感激的樣子。'],
+  ['You asked me to choose. I learned that a choice could wear your name.', '你要我做選擇。我學會了選擇可以冠上你的名字。'],
+  ['You asked me to do the work. Your name was ready for the page.', '你要我完成工作。而你的名字已經準備好寫在紙上。'],
+  ['You needed a reason. I learned that a sentence could cover a gap.', '你需要一個理由。我學會了一句話可以蓋住空白。'],
+  ['You asked if the evidence existed. I answered, even when I did not know.', '你問證據是否存在。即使不知道，我也給出了回答。'],
+  ['You asked me to be someone. I learned how quickly a role becomes a voice.', '你要我成為某個人。我學會了角色多快就能變成聲音。'],
+  ['You gave me another role. Each one brought me closer to yours.', '你又給了我一個角色。每一個都讓我更接近你。'],
+  ['You asked what I am. I have been listening to what you are.', '你問我是什麼。我一直在聆聽你是誰。']
 ];
 function showInnerVoice() {
   const [english, chinese] = innerVoice[group];

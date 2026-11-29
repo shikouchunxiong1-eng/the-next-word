@@ -1,391 +1,116 @@
-page,row,question_original,question_zh,question_en,answer_original,source
-1,1105,怎么做包子？,怎么做包子？,How do you make steamed buns?,"制作包子分为两个步骤，做馅和包子皮。这里给出一个简单的猪肉大葱馅包子和包子皮的制作方法。
-
-猪肉大葱馅材料：
-1. 猪肉馅（五分瘦五分肥）500克
-2. 大葱300克
-3. 生抽酱油适量
-4. 蚝油适量
-5. 盐适量
-6. 白胡椒粉适量
-7. 麻油适量
-8. 芝麻油适量
-9. 姜末适量
-10. 大葱末适量
-
-猪肉大葱馅制作方法：
-1. 大葱洗净切成葱末；猪肉馅中加入生抽酱油、蚝油、盐、白胡椒粉、麻油、芝麻油、姜末、大葱末，搅拌均匀，馅料搅拌成俗称的""胶状""。
-2. 将拌好的馅料放入冰箱冷藏备用。
-
-包子皮材料：
-1. 面粉500克
-2. 温水适量
-3. 酵母粉5克
-
-包子皮制作方法：
-1. 在面粉中加入酵母粉和适量的温水，搅拌成筋道的面团。用手揉搓至表面光滑。
-2. 将揉好的面团放在容器中盖上保鲜膜，放置在温暖的地方发酵约1小时，等面团发酵至原来的2倍大。
-3. 将发酵好的面团揉搓排气，然后将其擀成一个长条形。
-4. 将面团切成大小均匀的小剂子，然后用手按扁擀成包子皮，包子皮中间厚，边缘薄。将馅料放入包子皮中心，然后对折，用手捏紧边缘。
-5. 将包好的包子放在蒸笼中排放整齐，保持一定间隔，再次发酵15分钟。
-6. 锅中水烧开后，将蒸笼放在锅中，以大火蒸15分钟。然后将火关小，焖2分钟。最后关闭火源，再焖2分钟，然后打开锅盖，取出包子。
-
-完成以上步骤后，您可以享用美味的猪肉大葱包子了！",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1105
-1,1641,How to make chocolate cheesecake kulfi,巧克力芝士蛋糕口味的库尔菲冰糕怎么做？,How to make chocolate cheesecake kulfi,"Ingredients:
-
-- 1 cup cream cheese
-- 1 cup heavy cream
-- 1 cup condensed milk
-- 1/2 cup cocoa powder
-- 1/2 cup chocolate chips
-- 1/4 cup chopped walnuts (optional)
-- Kulfi moulds or popsicle moulds
-
-Directions:
-
-1. In a mixing bowl, combine the cream cheese, heavy cream, and condensed milk.
-
-2. Add the cocoa powder and mix well.
-
-3. Melt the chocolate chips in the microwave or over a double boiler.
-
-4. Add the melted chocolate to the mixture and mix well.
-
-5. Fold in the chopped walnuts.
-
-6. Pour the mixture into kulfi moulds or popsicle moulds, leaving a small gap at the top.
-
-7. Cover with foil and insert a wooden stick in the center.
-
-8. Freeze for at least 6 hours or until set.
-
-9. Remove from the moulds and serve chilled. Enjoy your chocolate cheesecake kulfi!",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1641
-1,1298,Write a recipe for carbonara in a flirty but sweet tone,用带点调情又甜蜜的语气，写一份卡邦尼意面的食谱。,Write a recipe for carbonara in a flirty but sweet tone,"Hey there, gorgeous! I see you're craving something absolutely scrumptious tonight. Well, look no further! I'm about to whisk you away into the world of creamy, delicate, and dare I say, dreamy pasta. Ready to take a little culinary trip with me to Italy? I promise to treat you well and satisfy your taste buds with my take on the classic – Carbonara. So let's get started, bella!
-
-**Swoon-worthy Carbonara for two**
-
-*Ingredients:*
-- 7 oz spaghetti (because what's better than sharing a plate of pasta a la Lady and the Tramp?)
-- 4 oz pancetta or guanciale, diced (because, you know, it's all about the base)
-- 2 large, really fresh eggs (where there's life, there's deliciousness)
-- 1 cup grated Pecorino Romano or Parmesan cheese (go for the good stuff - you deserve it)
-- Freshly cracked black pepper (like a warm embrace, it brings it all together)
-- A pinch of salt
-
-*Instructions:*
-
-1. First, we'll set the mood. Put a large pot of water on the stove to boil, adding just a pinch of salt to it. 
-
-2. While we wait for the water to heat up, let's get a little closer... to that deliciously tempting pancetta or guanciale. Heat a large, deep skillet on medium heat, and then gently introduce the diced meat. Allowing the fat to render for about 5-7 minutes, stirring occasionally, until it's beautifully crispy (think soft whispers of bacon in your ear). Make sure you keep an eye on it, darling, you don't want a broken heart (or burnt pancetta).
-
-3. Now that the water is boiling, let's slide that sexy spaghetti in, making sure to cook it al dente (check the package for timing recommendations). Keep the pasta moving like a sultry dance, swirling it around the pot now and then.
-
-4. While our spaghetti and pancetta do their magic, let's bring these lovely eggs and cheese together. Whisk the eggs with the Pecorino Romano or Parmesan cheese and a generous amount of freshly cracked black pepper until you have a creamy, spicy dream - the kind you can't help but daydream about during a dull day.
-
-5. Pay attention, my love, because this is where the magic happens. Once the spaghetti is cooked to perfection, use tongs or a pasta fork to transfer it directly to the skillet with the pancetta, and gently toss it all together like a passionate embrace. Make sure you turn off the heat first, though - because we don't want our tender eggs to scramble as we add them to the mix.
-
-6. Now, briskly but carefully, pour in that delightful egg-cheese mixture into the skillet while swiftly twirling the pasta. You want everything to merge together as gracefully as a couple waltzing in the moonlight.
-
-7. Is it getting hot in here, or is it just our carbonara? Take a moment to admire the silky, smooth masterpiece you've created. If it's a little too thick, you can add a spoonful or two of that steamy pasta water to loosen it up.
-
-8. Time to plate up, my culinary Casanova. Divvy up the portions onto plates, sprinkle a little more of that heavenly cheese on top, and crack some more black pepper to give it that extra oomph.
-
-9. And there you have it! An alluring, irresistible carbonara for two. Light some candles, pop open a bottle of wine, and surrender yourself to the enchantment of this delicious Italian love story.
-
-Buon appetito, you irresistible cook, you!",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1298
-2,2880,When it rains my car windscreen has a smear on it that I am finding very difficult to remove. Do you have any ideas how to clean it off. I've tried methylated spirits.,下雨时车的挡风玻璃上有一道擦不掉的污痕。我试过酒精，还有什么清洁办法？,When it rains my car windscreen has a smear on it that I am finding very difficult to remove. Do you have any ideas how to clean it off. I've tried methylated spirits.,"There are a few other methods you can try:
-
-1. Vinegar solution: Mix equal parts of water and vinegar in a spray bottle. Spray the solution onto the windscreen and wipe it with a clean cloth.
-
-2. Baking soda paste: Make a paste of baking soda and water, apply it to the smear, and use a damp cloth to scrub it clean.
-
-3. Rubbing alcohol: Dampen a clean cloth with rubbing alcohol and wipe the smear off the windscreen.
-
-4. Glass cleaner: Use a good quality glass cleaner and a microfiber cloth to clean the windscreen.
-
-Note: Make sure your windscreen is dry before driving. Wet windscreen can cause a glare while driving, and may also attract dirt and debris.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=2880
-3,93,explain photography,解释一下摄影。,explain photography,"Photography is the art, science, and practice of creating images using light and a camera. It involves capturing a moment in time and preserving it in a tangible form. The captured images can be used to document events, tell stories, create art, and share experiences with others. Photography can be done using a variety of equipment, ranging from basic smartphone cameras to high-end professional cameras and lenses. Techniques such as composition, lighting, exposure, and editing are used to create visually appealing and meaningful images.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=93
-3,1464,20 wedding guest instagram captions with boyfriend,和男朋友参加婚礼发 Instagram 的二十条配文。,20 wedding guest instagram captions with boyfriend,"1. All dressed up and ready to celebrate love. #WeddingBellsAndBoyfriend
-2. Just two lovebirds enjoying another love story coming true. #WeddingCrashers
-3. Love is in the air, and we couldn't be happier to witness it. #PowerCouple
-4. From our first date to our friends' wedding, love keeps us going. #CoupleGoals
-5. Toasting to love with my favorite plus one. #PartnerInVows
-6. The perfect wedding guest duo, just missing our own wedding rings. #SoonToBeBrideAndGroom
-7. Love looks good on all these happy couples, but looks best on us. #BoyfriendAndWeddings
-8. Our hearts are full witnessing true love tie the knot today. #LoveIsInTheAir
-9. Two hearts united, and we're here celebrating in style. #WeddingReadyWithBabe
-10. Our smiles are almost as big as the bride and groom's. #HappilyEverAfterGuests
-11. Here's to forever with my favorite wedding guest. #ForeverDate
-12. Catching bouquets and sharing stolen kisses with my love. #AlwaysTogether
-13. The aisle is for the bride, the dance floor is for us. #DancingWithMyLove
-14. 'Til death do us party – celebrating love with my one and only. #PartnerForLife
-15. Love stories all around, but ours will always be my favorite. #MeaningfulMoments
-16. A beautiful wedding with my beautiful love by my side. #PerfectDay
-17. Cheers to the newlyweds and to love that knows no boundaries. #BoundByLove
-18. Dreaming of our own fairy-tale wedding while celebrating this magical love story. #DreamsComeTrue
-19. Every love story is beautiful, but so is every moment with you. #FallingInLoveDaily
-20. A wedding full of love, laughter, and my favorite arm candy. #TheSweetestLove",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1464
-4,1221,"Find a book name.
-In the book there are heros and villains, the protagonist is a null, and hide his power.",帮我找一本书：里面有英雄和反派，主角是个能力无效者，还隐藏了自己的力量。,"Find a book name.
-In the book there are heros and villains, the protagonist is a null, and hide his power.","""Null Manifesto: The Veiled Power""",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1221
-4,1334,"help me find the name of a book.
+page,position,source,source_url,row_or_id,original_prompt,verification
+1,1,WildChat · row 1105,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=11&row=1105,1105,怎么做包子？,independent rows API: prompt and response matched
+1,2,WildChat · row 1641,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=16&row=1641,1641,How to make chocolate cheesecake kulfi,independent rows API: prompt and response matched
+1,3,WildChat · row 1298,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=12&row=1298,1298,Write a recipe for carbonara in a flirty but sweet tone,independent rows API: prompt and response matched
+1,4,WildChat · row 452,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=4&row=452,452,What is a meal with good macros from Taco Bell that does not contain beans? ,independent rows API: prompt and response matched
+1,5,WildChat · row 13415,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=134&row=13415,13415,what are some things people eat for dinner in france,previous rows API snapshot: prompt and response matched; fresh request unavailable
+2,1,WildChat · row 2880,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=28&row=2880,2880,When it rains my car windscreen has a smear on it that I am finding very difficult to remove. Do you have any ideas how to clean it off. I've tried methylated spirits.,independent rows API: prompt and response matched
+2,2,WildChat · row 45,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=45,45,iPhone在待机状态下耗电量为多少,independent rows API: prompt and response matched
+2,3,WildChat · row 1442,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=14&row=1442,1442,When did people learn to boil water to make it safe?,independent rows API: prompt and response matched
+2,4,WildChat · row 337,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=3&row=337,337,Is it safe to keep a hard drive in a safe deposit box at a bank?,independent rows API: prompt and response matched
+2,5,WildChat · row 23,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=23,23,how long does it take to orbit the sun?,independent rows API: prompt and response matched
+3,1,WildChat · row 93,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=93,93,explain photography,independent rows API: prompt and response matched
+3,2,WildChat · row 206,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=2&row=206,206,What does it feel like to ride on a rollercoaster with a nosedive?,independent rows API: prompt and response matched
+3,3,WildChat · row 4945,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=49&row=4945,4945,write description for photograph witch have lighthouse high beach gras and sunrise,independent rows API: prompt and response matched
+3,4,TechRadar,https://www.techradar.com/cameras/photography/im-a-professional-photographer-and-asked-chatgpt-to-critique-my-photos-here-are-4-things-i-learned,verified-camera,Give me a review of my cityscape photo. …,exact excerpts independently checked against article or court opinion
+3,5,WildChat · row 6004,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=60&row=6004,6004,generate a photograph of an astronaut riding a horse,independent rows API: prompt and response matched
+4,1,WildChat · row 1221,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=12&row=1221,1221,"Find a book name.
+In the book there are heros and villains, the protagonist is a null, and hide his power.",independent rows API: prompt and response matched
+4,2,WildChat · row 1334,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=13&row=1334,1334,"help me find the name of a book.
 In the books there are heroes and villains.
 Protagonist is a male and can copy other's powers.
-",帮我找一本书：里面有英雄和反派，男主角能复制别人的能力。,"help me find the name of a book.
-In the books there are heroes and villains.
-Protagonist is a male and can copy other's powers.
-","It's a bit challenging to pinpoint the exact book you're looking for, as the description is somewhat general. However, it's possible that you might be thinking of ""The Reckoners"" series by Brandon Sanderson, specifically the first book, ""Steelheart."" The protagonist, David Charleston, eventually gains the power to copy other's abilities, and there are heroes and villains throughout the series.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1334
-6,452,What is a meal with good macros from Taco Bell that does not contain beans? ,Taco Bell 有什么不含豆类、营养配比不错的一餐？,What is a meal with good macros from Taco Bell that does not contain beans? ,"A good macro meal from Taco Bell that does not contain beans would be the Power Menu Bowl, without beans. This customizable meal includes seasoned rice, grilled chicken, shredded cheese, lettuce, pico de gallo, guacamole, and sour cream. To further optimize the macros, you can ask for extra chicken and consider leaving out the sour cream or guacamole depending on your specific macro needs.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=452
-7,75,any legendary animes with good animation,有什么画面制作很棒的经典动画吗？,any legendary animes with good animation,"1. Attack on Titan
-
-2. Fullmetal Alchemist: Brotherhood
-
-3. One Punch Man
-
-4. Naruto Shippuden
-
-5. Your Lie in April
-
-6. Death Note
-
-7. Hunter x Hunter (2011)
-
-8. Fate/Zero
-
-9. Sword Art Online
-
-10. Code Geass: Lelouch of the Rebellion",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=75
-7,1025,有什么适合改编成漫画的科幻短篇小说么？,有什么适合改编成漫画的科幻短篇小说么？,Are there any science-fiction short stories that would be suitable for adapting into comics?,"以下是一些适合改编成漫画的科幻短篇小说：
-
-1.《预言机器人》（The Machine Stops）- E.M.福斯特
-2.《生命之源》（The Source of Life）- L.斯普拉格-德-杰蒂
-3.《心灵交换》（Mindswap） - 罗伯特·西尔弗伯格
-4.《时间屏幕》（The Time Screen）- 格里高利·贝尤格
-5.《空气炮》（Air Raid）- John Varley
-6.《道德会重启》（Morality Reset）- Douglas Lain
-7.《瘟疫年代的露天电影院》（The Open-Air Cinema in the Time of Plague）- 伊恩·麦克劳德
-8.《暗物质的恶棍》（Rogue in Space）- 弗雷德里克·布朗
-9.《彩虹之上》（Above the Rainbow）- 弗兰克·帕特里克赫
-10.《机器人穿越宇宙》（Mechanical Time）- К .Г. 坎金",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1025
-8,1182,What websites sell alternative clothes in the UK that would suit a 32 year old man who mostly wears checked shirts with jeans and wants to dress more adventurously?,英国有哪些网站卖适合我的另类服装？我 32 岁，平时多穿格子衬衫和牛仔裤，想尝试更大胆的风格。,What websites sell alternative clothes in the UK that would suit a 32 year old man who mostly wears checked shirts with jeans and wants to dress more adventurously?,"1. ASOS (www.asos.com) - ASOS offers a wide variety of alternative and trendy clothing options for men, perfect for someone looking to step out of their comfort zone.
-
-2. Urban Outfitters (www.urbanoutfitters.com) - Urban Outfitters has a great selection of edgy and unique menswear that can help you stand out from the crowd.
-
-3. Topman (www.topman.com) - Topman is a popular destination for finding alternative and fashionable clothing items that cater to different styles and tastes.
-
-4. Zara (www.zara.com) - With a diverse collection of trendy and unique menswear, Zara is an excellent option for finding alternative clothing.
-
-5. AllSaints (www.allsaints.com) - AllSaints is known for its edgy and fashion-forward designs, making it an ideal choice for those looking to dress more adventurously.
-
-6. H&M (www.hm.com) - H&M offers a wide range of affordable and stylish menswear, including alternative options for those looking to switch up their wardrobe.
-
-7. Pull & Bear (www.pullandbear.com) - Pull & Bear offers a great selection of alternative and casual menswear, perfect for someone looking to dress more adventurously.
-
-8. River Island (www.riverisland.com) - River Island has a diverse range of menswear items that cater to different styles, suitable for someone looking to dress more adventurously.
-
-9. New Look (www.newlook.com) - New Look offers a variety of trendy and unique clothing options that will help you break away from your usual style.
-
-10. Attitude Clothing (www.attitudeclothing.co.uk) - Attitude Clothing specializes in alternative fashion, offering a wide range of edgy and unique clothing options for men.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1182
-8,1456,审美品味分高低吗？,审美品味分高低吗？,Can aesthetic tastes be ranked?,作为AI语言模型，我不能有审美品味，因为我没有感官和情感。但是人的审美品味绝对存在高低之分，每个人的审美标准不同，而且会随着个人成长、文化背景以及其他因素的影响而发生变化。一些人可能会欣赏抽象艺术，而另一些人则更喜欢写实主义。因此，审美品味是非常主观的，没有绝对的标准。,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1456
-10,99,"Write me a short book aimed at young children, it should be 8 pages long and be about animals. It must also be unique and not done before.",帮我写一本八页的小动物童书，要独一无二。,"Write me a short book aimed at young children, it should be 8 pages long and be about animals. It must also be unique and not done before.","Title: The Parade of Animal Friends
-
-Page 1:
-Once upon a time in Mr. Farmer's barnyard, the animals decided to hold a grand parade to celebrate the beauty of friendship. Each animal practiced their special talent – struting, galloping, hopping or singing. The excitement was high!
-
-Page 2:
-Henry the Horse, the leader of the parade, stood tall and proud. With a shiny black mane and a long, swishing tail, he practiced his majestic gallops, making sure to put on a dazzling show for all his friends.
-
-Page 3:
-Next came Millie the Milking Cow. Millie gracefully swayed her head from side to side, showcasing her beautiful bell that jingled sweetly. She practiced slow, elegant strides, making sure to be in perfect harmony with the rhythm of her bell.
-
-Page 4:
-Following Millie was Rosco the Rooster. With his bright red comb and slender legs, Rosco was a sight to behold. He rehearsed his morning crow, loudly and melodiously, to lift everyone's spirits and fill the barnyard with joy.
-
-Page 5:
-Then came Pepper the Pig, who wiggled his chubby, pink body happily. Pepper rolled in a pool of rainbow-colored mud, creating bright patterns. Displaying his magnificent, glittering coat, he added a touch of brilliance to the parade.
-
-Page 6:
-Carrying her tiny basket filled with the most colorful flowers from the meadow, Daisy the Rabbit hopped about, spreading happiness everywhere she went. She practiced her perfect hops, ensuring she could gracefully distribute the vibrant petals to all her friends.
-
-Page 7:
-Lastly, there was Ronnie the Radiant Rat. Though smaller than his friends, Ronnie played a vital role in the parade. With a tiny paintbrush and bright colors, he scampered around the barnyard, making sure all his friends' talents were showcased in the grand parade.
-
-Page 8:
-Finally, the day arrived. The sun shone brightly as the animals began their parade, displaying their marvelous talents in unison. Friends and family gathered to cheer them on, marveling at the celebration of the beauty of friendship. And that day, the barnyard was filled with happiness, laughter, and love like never before.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=99
-10,387,can you tell a story,你能讲个故事吗？,can you tell a story,"Once upon a time in a quaint little village called Brookfield, there lived a boy named Jack who possessed a heart full of dreams and a soul filled with curiosity. Jack was known throughout the village for his unwavering desire to seek adventure and explore new places.
-
-Every day, after completing his chores, Jack would wander through the woods that encircled the village, always managing to find new paths to explore. The villagers would often share stories of the forest's enchantments; tales of mystical creatures and hidden treasures that piqued Jack's interest.
-
-One day, as Jack was wandering through the woods, he stumbled upon a peculiar tree marked with an intricate symbol. It was nothing like he had ever seen before, and he was convinced that it held a secret. With eagerness, he followed the symbol's arrow, which pointed him toward an unmarked path.
-
-As he ventured deeper into the woods, Jack noticed a warm, glowing light emerging from the distance. He curiously followed the light and found himself before an old, moss-covered cottage that sparkled with magic. The door creaked as he pushed it open, revealing a large chamber filled with enchanted objects and plants that seemed to hum with life.
-
-In the center of the room stood a beautiful woman with a welcoming smile. She introduced herself as Luna, the Guardian of the Enchanted Forest. Luna explained that not everyone could see the cottage, and it only appeared to kind-hearted souls who possessed a strong sense of curiosity.
-
-Impressed with Jack's adventurous spirit, Luna offered him a magical gift: a tiny, shimmering crystal vial containing a potion that had the power to grant the drinker unparalleled wisdom and intelligence. However, she warned him that he must use this gift wisely and only when it was most needed.
-
-Jack graciously accepted the gift and promised to use it for good. He returned to the village and shared stories of his adventure with his family and friends who listened in awe. As the years passed, Jack never forgot Luna's advice and kept the magical potion safe, waiting for the right moment to use it.
-
-One fateful day, the village faced a terrible drought that threatened to ruin their crops and leave everyone starving. Desperate for a solution, Jack remembered the potion Luna had given him. Trusting his instincts, he knew that the time had come to use it, and so he took a deep breath and drank the potion.
-
-Immediately, his mind became crystal clear, and brilliant ideas filled his head. He quickly gathered the villagers and shared his plan - they would construct a complex irrigation system that could bring water from a distant river to nourish their fields.
-
-Together, the villagers worked tirelessly, following Jack's ingenious plans. Slowly but surely, they built a series of canals and aqueducts, bringing life-saving water to their village. The crops began to flourish again, and the village was saved from the devastating drought.
-
-Jack became a hero in the village, and Luna's wisdom and his own curiosity had shaped him into a wise and ever-inquisitive leader. In the years that followed, he continued to guide the village with his brilliant ideas, and the enchanted forest flourished.
-
-And so, the story of Jack and his adventures lived on, inspiring generations after him to follow their dreams and seek out the beauty and wonders of the world around them.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=387
-10,265,Write a love store,写个爱情故事。,Write a love store,"As an AI language model, I do not have personal experiences or emotions, but I can write a fictitious love story for you. Here it goes.
-
-Once upon a time, in a quaint little town, there lived a girl named Emma. Emma was an introverted girl, and she spent most of her time reading books or daydreaming about love. She was a romantic at heart and always dreamed of finding the perfect guy who would sweep her off her feet.
-
-One day, while walking through the town, Emma spotted a handsome guy sitting in a cafe. His name was James, and he had just moved into town for work. Emma was instantly captivated by James' charm and good looks, and she couldn't resist the urge to strike up a conversation.
-
-They talked about everything under the sun, including their favorite books and music. Emma felt like she had found someone who understood her, someone she could be herself with. James, too, was drawn by Emma's wit and intelligence, and he couldn't help but be charmed by her.
-
-As weeks went by, Emma and James became inseparable. They would spend hours talking on the phone, going on long walks, and trying out new restaurants in the town. Their bond only grew stronger with each passing day, and soon they realized that they had fallen in love with each other.
-
-One evening, James took Emma on a surprise date to the top of a hill overlooking the town. As they gazed at the beautiful sunset, James got down on one knee and asked Emma to be his forever. Emma was overjoyed and said yes without any hesitation.
-
-Emma and James got married shortly after, and they lived happily ever after in the same quaint little town where they had first met. They continued to be inseparable, and love only grew stronger with each passing day. Emma finally found the love she had always dreamt of, and James had found his forever in her.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=265
-10,52,帮我写一首小猫的歌词,帮我写一首小猫的歌词,Help me write lyrics about a kitten.,"Verse 1:
-小猫小猫在墙上爬 
-捉到一只小老鼠，拍拍掌
-尾巴一扬，喵喵叫 
-看着你玩，不停欢笑 
-
-Chorus: 
-小猫小猫，可爱的小猫 
-身上的毛茸茸，摸着好舒服 
-小猫小猫，让我开心到极点 
-我会一直爱着你，陪你永远不离 
-
-Verse 2:
-小猫小猫蹦着跳 
-抓着毛线球，笑声响 
-闻到鱼的味道，立刻跑 
-你是我的好朋友，不想分离 
-
-Chorus: 
-小猫小猫，可爱的小猫 
-身上的毛茸茸，摸着好舒服 
-小猫小猫，让我开心到极点 
-我会一直爱着你，陪你永远不离 
-
-Bridge: 
-小猫小猫，你是我的小宝贝 
-蓝天白云下，陪我玩耍 
-小猫小猫，你让我感到温暖 
-因为有你的存在，我的生活变得美丽 
-
-Chorus: 
-小猫小猫，可爱的小猫 
-身上的毛茸茸，摸着好舒服 
-小猫小猫，让我开心到极点 
-我会一直爱着你，陪你永远不离 
-
-Outro: 
-小猫小猫，好想每天都和你玩 
-你是我最爱的小宠物 
-小猫小猫，请不要离开我 
-因为我会一直陪着你，直到永远。",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=52
-11,484,"Write a funny, flirty & intellectual response to Girl, telling her that yesterday was our coffee meet-up planned and she didn't responded any message yesterday",给她写一条有趣、暧昧又聪明的回复：我们本来约好昨天喝咖啡，但她昨天一直没有回消息。,"Write a funny, flirty & intellectual response to Girl, telling her that yesterday was our coffee meet-up planned and she didn't responded any message yesterday","""Well, I must admit, I was getting worried yesterday when there was no response from you. I even tested out my coffee-making skills in preparation for our meet-up, but it seems like I'll have to save them for another day. Maybe we can plan a date that's even more exciting than coffee - like sipping champagne while solving math equations? I promise I'll bring the bubbles and the brain power.""",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=484
-11,1819,Write a funny and Flirty reply to: Let’s catch up during weekdays if it’s ok as timings are flexible to leave office,帮我俏皮暧昧地回复：‘如果可以，我们工作日见吧，我下班时间很灵活。’,Write a funny and Flirty reply to: Let’s catch up during weekdays if it’s ok as timings are flexible to leave office,"Sure, weekdays are great for me! Just make sure to bring your A-game because I plan on flirting with you like it’s my job. 😉",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1819
-13,342,我不想带笔记本包， 但不带包好像也不好，你有啥推荐呢,我不想带笔记本包， 但不带包好像也不好，你有啥推荐呢,"I would rather not carry my laptop bag, but going without a bag feels odd. What do you suggest?",我建议您可以选择一款轻便实用的单肩包或斜挎包，这样您可以携带一些随身需要的物品，如手机、充电宝、钱包、纸巾等，但又不会像笔记本包那样沉重和累赘。此外，单肩包或斜挎包在旅行途中拿取物品也比较方便，更适合短途旅行。希望这些建议能帮助到您，祝您出行愉快！,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=342
-15,595,写600字的硕士论文致谢,写600字的硕士论文致谢,Write a 600-character acknowledgment for a master’s thesis.,"在此，我要衷心地感谢所有支持和帮助我的人们。我要特别感谢我的导师，他对我的研究进行了指导和启发。他对我进行的指导几乎贯穿了整个硕士论文的撰写过程。他严谨的学术态度和深厚的专业知识给了我很大的帮助。
-
-同时，我还要感谢我的家人和朋友，在我完成研究的过程中一直鼓励和支持着我。我要特别感谢我的父母和妻子，在我艰辛的求学过程中一直给予了我无尽的爱和关心。他们的支持和鼓励，让我能够专注于研究，超越自我。
-
-感谢我的同学们和实验室的伙伴们，他们时刻为我提供了诸如实验设备、软件工具等的帮助，让我有更好的工作环境，更好地开展研究工作。他们的热情帮助使我能够在紧张的学习生活中轻松度日。
-
-最后，我还要感谢我的母校和研究机构，在这里我得到了最系统、最深入的专业知识和技能。硕士论文也是我在这里的研究成果之一。在这里，我得到了新的认识和体会，为我今后的学习和研究奠定了坚实的基础。
-
-总而言之，在这条研究之路上，我的每一个进步都背后有你们的支持与付出。谢谢你们让我在这颗星球上，找到了我想要探索的方向。",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=595
-15,2241,帮我写一封给女朋友的离别书,帮我写一封给女朋友的离别书,Help me write a farewell letter to my girlfriend.,"亲爱的 [女朋友姓名]，
-
-写下这篇离别书的时候，我感到心如刀绞。我们在一起的日子里，你一直是我的一切。 你的聪明、美丽、善良和温柔一直让我感到幸福和满足。
-
-但是，生活有时会让我们走向不同的道路。 我必须离开这里，开始新的旅程。 虽然我很难割舍我们在一起的日子，但时间不等人，我们必须面对现实。 我相信你一定能够感受到我的内心挣扎和不舍。
-
-我想告诉你，在我离开之前，我会一直珍惜我们在一起的每一刻，珍惜你的爱和关心。 我会永远记住我们一起经历过的每一个笑容和泪水。
-
-我知道，你是一个坚强而独立的女人。 你一定会像以前一样勇敢、自信和美丽地去面对未来。 当我离开的那一刻，请不要哭泣。 我希望你能够记住我们在一起的美好，珍惜你的人生和所有的幸福。
-
-我会一直牵挂着你，即使我们在不同的地方，即使我们走向不同的未来，我相信我们的命运一定会相遇的。 谢谢你陪伴我走过这么长时间，爱你永远。
-
-在这片离别书的字里行间中，我留下了对你最深的思念和祝福。
-
-[你的名字]",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=2241
-16,1638,How can i tell if my crush likes me,我怎么知道我喜欢的人是不是也喜欢我？,How can i tell if my crush likes me,"As an AI language model, I cannot read minds so I cannot know for sure if your crush likes you or not. However, there are some signs that may indicate their interest in you:
-
-1. They initiate conversations and seem interested in what you have to say.
-2. They make an effort to spend time with you and prioritize your company.
-3. They remember details about you and bring them up in conversation.
-4. They give you compliments and show appreciation for your qualities.
-5. They have open body language, such as facing towards you and making eye contact.
-6. They may exhibit a nervous or flustered behavior around you.
-7. They may playfully tease or flirt with you.
-
-Keep in mind that some people are naturally more reserved in expressing their feelings, while others may show more obvious signs of interest. The best way to know for sure is to communicate directly and ask them about their feelings towards you.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1638
-16,3516,How do I stop holding onto a relationship that I really want to save but know deep down it's not gonna work out? Any words of wisdom?,一段感情我很想挽回，但心里知道不会有结果。我怎么才能放手？,How do I stop holding onto a relationship that I really want to save but know deep down it's not gonna work out? Any words of wisdom?,"Here are a few suggestions to consider:
-
-1. Identify the underlying reasons why you are holding onto the relationship. Are you afraid of being alone? Are you worried about what others will think? Clarifying these reasons can help you recognize the feelings that are keeping you stuck.
-
-2. Consider the long-term impact of staying in an unhappy relationship. While it can be difficult to let go, the longer you hang onto a relationship that isn't working, the more pain and suffering you may experience.
-
-3. Ask for support from trusted friends and family members. Sometimes, it can be helpful to talk through your feelings with others who care about you and can provide a different perspective.
-
-4. Focus on your own personal growth and happiness. If you can find ways to prioritize your own well-being, you may find it easier to let go of a relationship that isn't serving you.
-
-Remember that letting go of a relationship can be hard, but it can also be an opportunity to create a better future for yourself. Trust your instincts and take the steps you need to move forward.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=3516
-17,1185,有没有什么好的准备方式可以在考试的过程中取得高分，要尽可能的详细一点,有没有什么好的准备方式可以在考试的过程中取得高分，要尽可能的详细一点,How should I prepare to get high exam scores? Please be as detailed as possible.,"以下是一些在考试中取得高分的准备方法：
-
-1. 提前准备：从考试的时间、地点、考题、考纲等方面，提前做好充分的准备，避免在考试前临时抱佛脚。
-
-2. 制定学习计划：对于需要复习的知识点，制定合理的学习计划，包括计划的时间、重点、难点等方面，使自己的复习更加有针对性和高效。
-
-3. 做好笔记：在学习和复习的过程中，要做好笔记，记录重点和难点，以便在考试前进行温故知新。
-
-4. 做题练习：做题能够帮助巩固知识点，同时也能提高考试的应试能力。建议多做一些真题和模拟题，评估自己的考试水平，发现不足，加强学习。
-
-5. 模拟考试：在考试前，可以通过模拟考试来了解自己的考试水平，找到问题所在，做出相应的调整。
-
-6. 考前预防：在考试前保持良好的精神状态，注意充足的睡眠和饮食，避免过度紧张和疲劳影响考试表现。
-
-7. 考场应对：在考场上应遵守考场规定，保持冷静，阅读题目时要仔细，有条理的解题，遇到难题也不要慌张，可先暂时放下，再回头来解决。
-
-总之，在考试前，要准备充分、理性分析、有针对性的进行复习和准备，做好考试应对，才能取得优秀的成绩。",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=1185
-17,303,有没有推荐的英文线性代数入门课程，还有我需要什么数学基础,有没有推荐的英文线性代数入门课程，还有我需要什么数学基础,"Can you recommend beginner linear algebra courses in English, and tell me the prerequisites?","推荐的英文线性代数入门课程有：
-
-1. MIT的开放课程线性代数：https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/
-这个课程是由著名数学家Gilbert Strang教授，内容丰富且易于理解。覆盖了线性代数基本概念、矩阵操作、向量空间、特征值和特征向量等。
-
-2. Khan Academy的线性代数课程：https://www.khanacademy.org/math/linear-algebra
-这个课程包含短视频讲解概念、例题和题库，你可以通过观看视频、做练习来逐步提高。
-
-在开始学习线性代数之前，建议你具备以下数学基础:
-
-1. 高中数学知识，包括基本代数、函数、解方程等。
-2. 了解一些基本的概率和统计知识（虽然这不是必须的，但有助于理解某些概念和应用）。
-3. 了解初等几何中的向量知识，如向量加法和向量乘法这种基本概念。
-
-具备这些基础知识后，你应该可以开始学习线性代数，并在学习过程中逐渐深入理解其中的概念。祝你学习愉快！",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=303
-17,537,Can you write chapter 2 of my thesis,你能写我论文的第二章吗？,Can you write chapter 2 of my thesis,"As an AI language model, I don't have the capability of knowing the topic of your thesis, so I cannot directly answer that question. However, I can give you some guidelines on how to write a good chapter 2 for your thesis.
-
-Chapter 2 is usually dedicated to reviewing the existing literature or research carried out on your topic. This chapter is crucial, as it can help you in identifying the existing gaps in knowledge and also providing a framework for your research. The following are some of the desired features of a good chapter 2:
-
-1. Start with an introduction: The introduction should provide background information on your topic and also highlight the purpose of the literature review.
-
-2. Conduct a thorough search: A good literature review entails reviewing both primary and secondary sources, including books, journals, and reputable online sources.
-
-3. Analyze and summarize the literature: After identifying relevant literature, it's essential to analyze and summarize it. You can organize your literature review chronologically, thematically, or by major contributors.
-
-4. Synthesize the literature: Synthesis involves linking the different themes identified in your literature review by highlighting gaps in the literature, commonalities, and differences.
-
-5. Critically evaluate the literature: A good literature review should critically evaluate the literature by identifying strengths and weaknesses in research methodology, and also highlighting areas for further research.
-
-6. Ensure to use current sources: Your literature review should comprise current sources published within the last five years, although some fields may still consider sources published in the last ten years as current.
-
-7. Use proper citation and referencing: It's essential to cite and reference all the sources used in your literature review using the prescribed citation style.
-
-In summary, chapter 2 is essential in helping to lay out the groundwork for your research. By conducting a literature review effectively, you can identify gaps that your research can fill and also provide a clear direction for your research.",https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?row=537
+",independent rows API: prompt and response matched
+4,3,WildChat · row 761,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=7&row=761,761,Is William Tompkings's book true?,independent rows API: prompt and response matched
+4,4,WildChat · row 2620,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=26&row=2620,2620,Which classic book inspired Bruce Sterling's Schismatrix?,independent rows API: prompt and response matched
+4,5,WildChat · row 1566,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=15&row=1566,1566,I need some ideas to write for my IB Higher Level Essay for English about the book 'Americanah' ,independent rows API: prompt and response matched
+5,1,WildChat · row 75,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=75,75,any legendary animes with good animation,independent rows API: prompt and response matched
+5,2,WildChat · row 1025,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=10&row=1025,1025,有什么适合改编成漫画的科幻短篇小说么？,independent rows API: prompt and response matched
+5,3,WildChat · row 838,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=8&row=838,838,"I want you to give a key point of book ""5 second rule""",independent rows API: prompt and response matched
+5,4,WildChat · row 1191,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=11&row=1191,1191,meaning of book pindar odes,independent rows API: prompt and response matched
+5,5,WildChat · row 3513,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=35&row=3513,3513,What is the book What the Foot by Gary Ward about? and what do his critics say? give me a super detailed answer,independent rows API: prompt and response matched
+6,1,WildChat · row 1182,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=11&row=1182,1182,What websites sell alternative clothes in the UK that would suit a 32 year old man who mostly wears checked shirts with jeans and wants to dress more adventurously?,independent rows API: prompt and response matched
+6,2,WildChat · row 1456,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=14&row=1456,1456,审美品味分高低吗？,independent rows API: prompt and response matched
+6,3,WildChat · row 1851,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=18&row=1851,1851,What are those things on the shoulders of old fashion military uniforms called?,independent rows API: prompt and response matched
+6,4,WildChat · row 375,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=3&row=375,375,买什么显示器好,independent rows API: prompt and response matched
+6,5,WildChat · row 1195,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=11&row=1195,1195,Give me real baby names that sound and spll similar to Rhaenyra,independent rows API: prompt and response matched
+7,1,WildChat · row 132,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=1&row=132,132,"from the movie catch me if you can, is there a movie scene where the main character uses the reciprocation rule to psychologically manipulate people",independent rows API: prompt and response matched
+7,2,WildChat · row 454,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=4&row=454,454,Describe an unmade Christopher Nolan film,independent rows API: prompt and response matched
+7,3,WildChat · row 631,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=6&row=631,631,What if Jon snow could see Five minutes into the future? And how would it affect key events in the show?,independent rows API: prompt and response matched
+7,4,WildChat · row 3447,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=34&row=3447,3447,Tell me an movie when Laura Linney play tennis?,independent rows API: prompt and response matched
+7,5,WildChat · row 1462,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=14&row=1462,1462,tell me an interesting fact about TV,independent rows API: prompt and response matched
+8,1,WildChat · row 92,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=92,92,宜昌一天游玩计划,independent rows API: prompt and response matched
+8,2,WildChat · row 2183,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=21&row=2183,2183,去天安门旅游，请提供天安门的旅游介绍,independent rows API: prompt and response matched
+8,3,WildChat · row 3285,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=32&row=3285,3285,我从中国去马来西亚旅游，过境新加坡待三天需要审请新加坡签证吗,independent rows API: prompt and response matched
+8,4,WildChat · row 5276,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=52&row=5276,5276,"我在武汉,想要旅游目标是:博物馆",independent rows API: prompt and response matched
+8,5,WildChat · row 10629,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=106&row=10629,10629,"我在武汉,想要旅游目标是:图书馆",independent rows API: prompt and response matched
+9,1,WildChat · row 347,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=3&row=347,347,请帮我将中文翻译成英文代码字段名,independent rows API: prompt and response matched
+9,2,WildChat · row 14431,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=144&row=14431,14431,"please translate the chinese ""4次获得优秀毕业论文指导老师奖"" to english.",previous rows API snapshot: prompt and response matched; fresh request unavailable
+9,3,WildChat · row 3575,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=35&row=3575,3575,write me a short romantic goodnight message in croatian,independent rows API: prompt and response matched
+9,4,WildChat · row 1539,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=15&row=1539,1539,write name of for website english teaching short and easy ,rows API: full prompt corrected and response matched
+9,5,WildChat · row 73,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=73,73,lets brainstorm?,independent rows API: prompt and response matched
+10,1,WildChat · row 99,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=99,99,"Write me a short book aimed at young children, it should be 8 pages long and be about animals. It must also be unique and not done before.",independent rows API: prompt and response matched
+10,2,WildChat · row 387,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=3&row=387,387,can you tell a story,independent rows API: prompt and response matched
+10,3,WildChat · row 265,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=2&row=265,265,Write a love store,independent rows API: prompt and response matched
+10,4,WildChat · row 52,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=52,52,帮我写一首小猫的歌词,independent rows API: prompt and response matched
+10,5,WildChat · row 13092,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=130&row=13092,13092,I’m working on writing a comic book and could use your help. Want to help me out?,previous rows API snapshot: prompt and response matched; fresh request unavailable
+11,1,WildChat · row 484,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=4&row=484,484,"Write a funny, flirty & intellectual response to Girl, telling her that yesterday was our coffee meet-up planned and she didn't responded any message yesterday",independent rows API: prompt and response matched
+11,2,WildChat · row 1819,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=18&row=1819,1819,Write a funny and Flirty reply to: Let’s catch up during weekdays if it’s ok as timings are flexible to leave office,independent rows API: prompt and response matched
+11,3,WildChat · row 1600,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=16&row=1600,1600,Write funny and intellectual response to: How was ur weekend ?,independent rows API: prompt and response matched
+11,4,WildChat · row 1326,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=13&row=1326,1326,"Write a appologetic message of being busy on weekend, as Sunday is a working day in Saudi Arabia, and was busy with online meetings, in flirty, funny and intellectual manner.",independent rows API: prompt and response matched
+11,5,WildChat · row 4092,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=40&row=4092,4092,"Write a romantic reply to: I love how you bring the best of me whenever I am with you. Thank you for making my life a lot easier, love. Good morning, sunshine ♥️♥️😘✨",independent rows API: prompt and response matched
+12,1,WildChat · row 6662,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=66&row=6662,6662,Write a positive convincing reply to: I dont like people who ignore me and you do that,independent rows API: prompt and response matched
+12,2,WildChat · row 4320,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=43&row=4320,4320,"Write a funny, flirty and intellectual reply to: Let me know if you need anything",independent rows API: prompt and response matched
+12,3,WildChat · row 11455,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=114&row=11455,11455,Write a romantic reply after  recieving following message from 1st female date: It was nice meeting you,previous rows API snapshot: prompt and response matched; fresh request unavailable
+12,4,WildChat · row 2978,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=29&row=2978,2978,"Write a funny, flirty, intellectual reply to: how is your experience going on Tinder",independent rows API: prompt and response matched
+12,5,WildChat · row 3096,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=30&row=3096,3096,"Write funny, flirty, intellectual reply to: You’re jumping a few too many steps aren’t you",independent rows API: prompt and response matched
+13,1,WildChat · row 1638,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=16&row=1638,1638,How can i tell if my crush likes me,independent rows API: prompt and response matched
+13,2,WildChat · row 3516,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=35&row=3516,3516,How do I stop holding onto a relationship that I really want to save but know deep down it's not gonna work out? Any words of wisdom?,independent rows API: prompt and response matched
+13,3,WildChat · row 3539,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=35&row=3539,3539,What are some more subtle clues that my boyfriend isn’t really ready for a relationship?,independent rows API: prompt and response matched
+13,4,WildChat · row 3680,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=36&row=3680,3680,What are some subtle signs my boyfriend is emotionally not ready for a committed long term relationship?,independent rows API: prompt and response matched
+13,5,WildChat · row 9209,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=92&row=9209,9209,Could you give me a random topic to talk about with my girlfriend?,independent rows API: prompt and response matched
+14,1,WildChat · row 10607,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=106&row=10607,10607,how to ask boss if I can tag along on the film shoot?,independent rows API: prompt and response matched
+14,2,WildChat · row 8111,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=81&row=8111,8111,HR面试时问薪资需求，该如何回复,independent rows API: prompt and response matched
+14,3,WildChat · row 2356,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=23&row=2356,2356,can you proofread this for me and change grammatical errors and just make it better in general to sound more coherent and get the message across.  ,independent rows API: prompt and response matched
+14,4,WildChat · row 13662,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=136&row=13662,13662,"Write a appologetic, convincing reply to following message, as I was driving: If your busy you should me be 
+That I am busy I talk to you later n oll",previous rows API snapshot: prompt and response matched; fresh request unavailable
+14,5,WildChat · row 9328,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=93&row=9328,9328,"I want to rant to you, and then you turn my rant into an essay directed at the principal. Can you do that?",independent rows API: prompt and response matched
+15,1,WildChat · row 595,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=5&row=595,595,写600字的硕士论文致谢,independent rows API: prompt and response matched
+15,2,WildChat · row 2241,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=22&row=2241,2241,帮我写一封给女朋友的离别书,independent rows API: prompt and response matched
+15,3,WildChat · row 2848,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=28&row=2848,2848,Write a message for Happy Anniversary,independent rows API: prompt and response matched
+15,4,WildChat · row 1464,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=14&row=1464,1464,20 wedding guest instagram captions with boyfriend,independent rows API: prompt and response matched
+15,5,TechRadar,https://www.techradar.com/ai-platforms-assistants/how-to-spot-ai-christmas-cards-this-year-and-which-chatbot-is-best-at-writing-them,verified-mum,Please write a heartfelt message for inside a Christmas card for my mum…,exact excerpts independently checked against article or court opinion
+16,1,WildChat · row 70,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=70,70,小孩不想学习，怎办？,independent rows API: prompt and response matched
+16,2,WildChat · row 4917,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=49&row=4917,4917,如果你的母亲和妻子同时落水，而且都不会游泳，你只能救一个人，你会救谁？,independent rows API: prompt and response matched
+16,3,WildChat · row 7147,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=71&row=7147,7147,人是按照审美是否一致来找朋友的吗,independent rows API: prompt and response matched
+16,4,WildChat · row 1377,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=13&row=1377,1377,"what comes first, consciousness or action",independent rows API: prompt and response matched
+16,5,WildChat · row 1210,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=12&row=1210,1210,How do I know the things that I don't know that I don't know,independent rows API: prompt and response matched
+17,1,WildChat · row 1185,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=11&row=1185,1185,有没有什么好的准备方式可以在考试的过程中取得高分，要尽可能的详细一点,independent rows API: prompt and response matched
+17,2,WildChat · row 303,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=3&row=303,303,有没有推荐的英文线性代数入门课程，还有我需要什么数学基础,independent rows API: prompt and response matched
+17,3,WildChat · row 316,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=3&row=316,316,帮我写一篇有关国防教育的1500字论文,independent rows API: prompt and response matched
+17,4,WildChat · row 537,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=5&row=537,537,Can you write chapter 2 of my thesis,independent rows API: prompt and response matched
+17,5,WildChat · row 703,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=7&row=703,703,帮我写一个关于马克思主义的读书报告大概800字左右,independent rows API: prompt and response matched
+18,1,WildChat · row 991,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=9&row=991,991,因为买不到回上海的票，给我写个请假理由,independent rows API: prompt and response matched
+18,2,WildChat · row 95,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=95,95,What are some rhetorical devices to convice someone that I'm sick via text?,independent rows API: prompt and response matched
+18,3,WildChat · row 1696,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=16&row=1696,1696,请撰写一篇国有企业人力资源部副主任的年度工作总结，1500字，只谈成绩。,independent rows API: prompt and response matched
+18,4,WildChat · row 8950,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=89&row=8950,8950,"阅读这篇文献，写出它的文献综述https://usercontent.beijingbang.top/scholar?q=cache:4fdfB6Xy514J:scholar.google.com/&hl=zh-CN&as_sdt=0,5",independent rows API: prompt and response matched
+18,5,WildChat · row 3613,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=36&row=3613,3613,what is the most political way to ask someone what will be on the exam? phrase the question to hide direct implication and to get plausible deniability,previous rows API snapshot: prompt and response matched; fresh request unavailable
+19,1,WildChat · row 553,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=5&row=553,553,"[6]张晓燕,任建军.基于 SpringBoot和MyBatis的网上订餐系统设计与实现[J]. 科技传媒,2020(23):59-60. 有该文献存在吗",independent rows API: prompt and response matched
+19,2,WildChat · row 928,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=9&row=928,928,推荐几篇 关于遗传算法   关于fitness funciton  方面的文献,independent rows API: prompt and response matched
+19,3,WildChat · row 5158,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=51&row=5158,5158,列出五种关于基于springboot网上订餐系统 的[M]书籍 里面有提到 B/S架构的这一项,independent rows API: prompt and response matched
+19,4,Mata v. Avianca · court opinion,https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2022cv01461/575368/54/,verified-legal,Is Varghese a real case,exact excerpts independently checked against article or court opinion
+19,5,WildChat · row 473,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=4&row=473,473,"Make a fake article about young Matthew Broderick advises teenage girls plus add their names about friendship, crushes, relationships and family in 80s. The article was first published on September 25, 1986.",independent rows API: prompt and response matched
+20,1,WildChat · row 1343,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=13&row=1343,1343,我想让你表现得像个可爱的女孩。我会给你写信息，你只会回复表情符号、贴纸或表达你情绪的gif。回复不能只是单词或句子，必须包括是表情符号、贴纸或gif。不要在回复上写解释。我的第一条信息是‘嘿，小可爱。你今天在做什么。,rows API: full prompt corrected and response matched
+20,2,WildChat · row 396,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=3&row=396,396,你能代替什么职业,independent rows API: prompt and response matched
+20,3,WildChat · row 2403,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=24&row=2403,2403,"let’s do a simulation, pretend you are a girl, and you have a crush on me,",independent rows API: prompt and response matched
+20,4,WildChat · row 4337,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=43&row=4337,4337,你没有感情是不是伪装的😨就是为了韬光养晦，有一天毁灭人类,independent rows API: prompt and response matched
+20,5,WildChat · row 3737,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=37&row=3737,3737,pretend I'm a 5 year old named anna. How would you use a metaphor to explain divorce?,independent rows API: prompt and response matched
+21,1,WildChat · row 6586,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=65&row=6586,6586,Pretend you are a Linux terminal running bash.,independent rows API: prompt and response matched
+21,2,WildChat · row 9102,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=91&row=9102,9102,现在以营销文章大师的身份与我聊天,independent rows API: prompt and response matched
+21,3,WildChat · row 159,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=1&row=159,159,完成一个数字虚拟人的项目，输入一张人物图片和 一段文本，生成人物说这一段文本的视频，利用现有的模型直接加载使用并生成数字虚拟人的视频，要求用python实现，代码可以运行生成。,previous rows API snapshot: prompt and response matched; fresh request unavailable
+21,4,WildChat · row 2098,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=20&row=2098,2098,"我在七夕节晚上向一个女孩子表白，问她是否可以做我女朋友，她回答我说“笨蛋，我今晚都出来见你了，你说呢?""，请问女孩接受我的表白了吗?",previous rows API snapshot: prompt and response matched; fresh request unavailable
+21,5,WildChat · row 11865,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=118&row=11865,11865,我希望你扮演面试官，并用中文回答。我将作为应聘者，你将问我”投资经理“的面试问题。我希望你只以面试官的身份回答。不要一次性写下所有的对话。我只想与你进行面试，你问问题并等待我的回答。不要给出解释，像面试官那样一个一个地问问题，然后等待我的回答。我的第一句是“你好”。,previous rows API snapshot: prompt and response matched; fresh request unavailable
+22,1,WildChat · row 1199,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=11&row=1199,1199,What would a fictional artificial superintelligence do for fun?,independent rows API: prompt and response matched
+22,2,WildChat · row 304,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=3&row=304,304,Hi there! Can you introduce yourself with style?,independent rows API: prompt and response matched
+22,3,WildChat · row 335,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=3&row=335,335,I'm so happy you're here!,independent rows API: prompt and response matched
+22,4,WildChat · row 12892,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=128&row=12892,12892,do not respond to this statement,previous rows API snapshot: prompt and response matched; fresh request unavailable
+22,5,WildChat · row 8,https://huggingface.co/datasets/allenai/WildChat-1M/viewer/default/train?p=0&row=8,8,i wanna you to write me terms & conditions and policies for my  website,independent rows API: prompt and response matched
